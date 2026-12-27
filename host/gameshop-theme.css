@@ -1,0 +1,194 @@
+/* ===== Game Shop theme: cosmetic overrides only =====
+   Matches the Game Shop identity (dark surfaces, violet/cyan accents,
+   GS mark + GAME SHOP wordmark). No IDs, classes used by scripts, or
+   layout hooks are renamed here. */
+
+html{background:#07070c}
+body{
+  color:#e8ecf5;
+  background:
+    radial-gradient(1100px 520px at 12% -8%, rgba(124,92,255,.22), transparent 62%),
+    radial-gradient(900px 480px at 105% 112%, rgba(0,212,255,.14), transparent 60%),
+    #07070c;
+}
+
+/* Brand lockup */
+.gs-brand{
+  display:-webkit-box;display:-webkit-flex;display:flex;
+  -webkit-align-items:center;align-items:center;
+  -webkit-justify-content:center;justify-content:center;
+  margin:0 auto .9rem;text-align:left;
+}
+.gs-mark{
+  -webkit-flex:0 0 auto;flex:0 0 auto;
+  width:52px;height:52px;border-radius:15px;
+  display:-webkit-box;display:-webkit-flex;display:flex;
+  -webkit-align-items:center;align-items:center;
+  -webkit-justify-content:center;justify-content:center;
+  margin-right:.85rem;
+  font-family:"Segoe UI",Arial,sans-serif;font-size:1.2rem;font-weight:900;letter-spacing:.02em;
+  color:#05070d;
+  background:linear-gradient(135deg,#8b6cff 0%,#00d4ff 100%);
+  box-shadow:0 0 28px rgba(124,92,255,.45), inset 0 1px 0 rgba(255,255,255,.45);
+}
+.gs-word{
+  display:-webkit-box;display:-webkit-flex;display:flex;
+  -webkit-flex-direction:column;flex-direction:column;
+  text-align:left;
+}
+.gs-word b{
+  font-family:"Segoe UI",Arial,sans-serif;font-size:1.55rem;font-weight:900;
+  letter-spacing:.22em;line-height:1.05;color:#fff;
+}
+.gs-word span{
+  font-family:"Courier New",Courier,monospace;font-size:.7rem;letter-spacing:.16em;
+  text-transform:uppercase;color:#98a2b7;margin-top:.25rem;
+}
+
+/* Version pill */
+.ver-pill{
+  background:rgba(0,212,255,.08);
+  border:1px solid rgba(0,212,255,.35);
+  color:#7dd3fc;
+  box-shadow:0 0 18px rgba(0,212,255,.12);
+}
+
+/* Cards */
+#homeCard,#homeInfo,#loader .postjb-card,#loaderInfo{
+  background:linear-gradient(180deg, rgba(18,20,34,.94), rgba(11,13,22,.92));
+  border:1px solid rgba(255,255,255,.08);
+  box-shadow:0 18px 50px rgba(0,0,0,.35);
+}
+
+/* Hero */
+.home-title{color:#fff}
+.home-title .wk{color:#00d4ff;-webkit-text-fill-color:#00d4ff}
+.home-div{color:#8b93a5}
+.home-div i{background:linear-gradient(90deg, rgba(139,108,255,.12), rgba(0,212,255,.65))}
+.home-lock rect{fill:#00d4ff}
+.home-lock rect:last-child{fill:#fff}
+.home-lock circle{fill:#fff}
+.home-lock path{stroke:#8b6cff}
+#sub{color:#98a2b7}
+
+/* Primary buttons and progress pills */
+#run,#b,#status.pill-run,#statusMsg .pill-run{
+  background:linear-gradient(135deg,#8b6cff 0%,#00d4ff 100%);
+  color:#05070d;
+  box-shadow:0 12px 30px rgba(0,212,255,.18);
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+#run.retry,#b.retry{
+  background:linear-gradient(135deg,#f59e0b 0%,#fbbf24 100%);
+  color:#1a1200;
+}
+#successMsg{
+  background:linear-gradient(135deg,#22c55e 0%,#7cffb2 100%);
+  color:#04130a;
+  box-shadow:0 12px 30px rgba(34,197,94,.18);
+}
+#elapsedMsg{color:#7dd3fc}
+#msg.ok,#doneLabel.ok{color:#7cffb2}
+#msg.bad,#doneLabel.bad{color:#ff7b93}
+#failMsg{
+  background:rgba(255,77,109,.12);
+  border:1px solid rgba(255,123,147,.35);
+  color:#ffb4c0;
+}
+
+/* Console chips */
+.hi-chip{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.10);
+  color:#e8ecf5;
+}
+.hi-chip .k{color:#98a2b7}
+.hi-chip b{color:#fff}
+.hi-chip.ok{
+  background:rgba(124,255,178,.08);
+  border-color:rgba(124,255,178,.35);
+}
+.hi-chip.ok .k,.hi-chip.ok b{color:#7cffb2}
+.hi-chip.off b{color:#7c8798}
+
+/* Section labels */
+#homeInfo .label,#loaderInfo .label,.settings .label{color:#9fb0c9}
+
+/* Options rail */
+.settings{
+  background:rgba(10,12,21,.92);
+  border-left:1px solid rgba(255,255,255,.08);
+}
+.settings .hint{color:#8b93a5}
+.settings .opt{
+  background:rgba(139,108,255,.10);
+  border:1px solid rgba(139,108,255,.35);
+  color:#fff;
+}
+.settings .opt .t{color:#fff}
+.settings .opt .d{color:#98a2b7}
+.settings .mini{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.14);
+  color:#cbd5e1;
+}
+.settings .mini.on,.settings .mini.model-pick.on{
+  background:linear-gradient(135deg,#8b6cff,#00d4ff);
+  color:#05070d;
+  border-color:transparent;
+}
+
+/* Footer */
+#footer{color:#7c8798}
+#footer b{color:#fff;font-weight:800}
+#footer a{color:#7dd3fc}
+.gs-host{color:#7dd3fc;font-weight:800;letter-spacing:.06em}
+
+/* History + step pills */
+.hrow .hdate,#historyEmpty{color:#8b93a5}
+.rstep{
+  color:#8b93a5;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.12);
+}
+.rstep.active{
+  color:#7dd3fc;
+  border-color:rgba(0,212,255,.45);
+  background:rgba(0,212,255,.08);
+}
+.rstep.done{
+  color:#7cffb2;
+  border-color:rgba(124,255,178,.35);
+  background:rgba(34,197,94,.10);
+}
+
+/* 14.05 debug stages */
+#dbgStage{
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.08);
+}
+.st-row{color:rgba(139,147,165,.55)}
+.st-row.done{color:#7cffb2}
+.st-row.active{color:#7dd3fc}
+.st-note{
+  color:#a5b0c4;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+
+/* Narrow and short screens */
+@media (max-width:1100px){
+  .settings{border:1px solid rgba(255,255,255,.08)}
+}
+@media (max-width:480px){
+  .gs-brand{margin-bottom:.7rem}
+  .gs-mark{width:44px;height:44px;border-radius:12px;font-size:1.05rem;margin-right:.65rem}
+  .gs-word b{font-size:1.25rem;letter-spacing:.18em}
+  .gs-word span{font-size:.6rem}
+}
+@media (max-height:780px){
+  .gs-brand{margin-bottom:.55rem}
+  .gs-mark{width:44px;height:44px;border-radius:12px;font-size:1.05rem}
+  .gs-word b{font-size:1.3rem}
+  .gs-word span{font-size:.62rem}
+}

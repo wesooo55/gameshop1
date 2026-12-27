@@ -1,0 +1,15 @@
+CACHE MANIFEST
+# rev 27 Game Shop
+# rev 6
+
+index.html
+f.ttf
+goldhen.bin
+rpc_worker.js
+../gameshop-theme.css
+
+NETWORK:
+*
+
+FALLBACK:
+index.html index.html
